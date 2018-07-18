@@ -1,0 +1,28 @@
+# Welcome to the WorkingJSON wiki!
+
+Esto es una comprobación de inicio de sesión teniendo los datos de usuarios almacenados en un .txt en formato JSON, de la siguiente manera:
+
+{
+    users: [
+        {
+            "name":"name1",
+            "pass":"pass1"
+        },
+        {
+            "name":"name2",
+            "pass":"pass2"
+        },
+        {
+            "name":"name3",
+            "pass":"pass3"
+        },
+        {
+            "name":"name4",
+            "pass":"pass4"
+        }
+        
+    ]
+}
+
+Actualmente el proyecto en Unity te dice si el usuario existe, si es asi si la contraseña es incorrecta y si todo esta bien hace un ingreso exitoso!
+
